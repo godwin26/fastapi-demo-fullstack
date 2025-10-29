@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+*.sqlite3
+
+# FastAPI / backend
+backend/__pycache__/
+backend/fastapiproject/
+backend/.env
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
